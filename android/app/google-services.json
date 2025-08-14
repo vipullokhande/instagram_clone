@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "529917683984",
+    "project_id": "instagram-2f436",
+    "storage_bucket": "instagram-2f436.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529917683984:android:10b63c73bdec469dab1d95",
+        "android_client_info": {
+          "package_name": "com.example.instagraam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDwtF0gDk1eGeqd4qk63PQtmXPt5Jd8Fg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529917683984:android:f18a757f663bc592ab1d95",
+        "android_client_info": {
+          "package_name": "com.example.instagram_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDwtF0gDk1eGeqd4qk63PQtmXPt5Jd8Fg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
